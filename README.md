@@ -4,7 +4,7 @@
 
 A fast, modern CLI tool for automatically organizing files in directories. Features a beautiful TUI with real-time preview, duplicate detection, and intelligent categorization.
 
-![File Organizer TUI Screenshot](Screenshot%202026-04-29%20at%2011.08.00.png)
+![File Organizer TUI Screenshot](screenshot.png)
 
 *Interactive TUI showing file listing, statistics panel, and keyboard shortcuts*
 
@@ -34,8 +34,8 @@ A fast, modern CLI tool for automatically organizing files in directories. Featu
 
 ```bash
 # Clone the repository
-git clone https://github.com/SaschaKohler/file-organizer.git
-cd file-organizer
+git clone https://github.com/DhruvDhangar/File-Organizer.git
+cd File-Organizer
 
 # Build (Release)
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
@@ -232,7 +232,3 @@ See `docs/TESTING.md` for details.
 - **Template constraints**: Type-safe generic functions
 - **Structured bindings**: `auto [category, count]`
 - **std::ranges::sort**: Modern sorting
-
-## License
-
-[MIT](LICENSE)
